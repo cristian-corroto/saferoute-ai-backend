@@ -8,13 +8,13 @@
 
 <br>
 
-[![Documentación en vivo](https://img.shields.io/badge/docs-en%20vivo-0D1117?style=for-the-badge&labelColor=1DDB94)](https://saferoute-ai-backend-kt6q.onrender.com/docs)
-[![App Android](https://img.shields.io/badge/app-Android-0D1117?style=for-the-badge&labelColor=161C27)](https://github.com/cristian-corroto/saferoute-ai-android)
+[![Documentación en vivo](.github/readme/insignias/docs-en-vivo-0d1117-2373.svg)](https://saferoute-ai-backend-kt6q.onrender.com/docs)
+[![App Android](.github/readme/insignias/app-android-0d1117-7d9d.svg)](https://github.com/cristian-corroto/saferoute-ai-android)
 
-![Python](https://img.shields.io/badge/Python-3-0D1117?style=for-the-badge&logo=python&logoColor=F5C842)
-![FastAPI](https://img.shields.io/badge/FastAPI-REST-0D1117?style=for-the-badge&logo=fastapi&logoColor=1DDB94)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-Random%20Forest-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![DAM](https://img.shields.io/badge/proyecto%20final-DAM%202026-0D1117?style=for-the-badge&labelColor=E24B4A)
+![Python](.github/readme/insignias/python-3-0d1117-a208.svg)
+![FastAPI](.github/readme/insignias/fastapi-rest-0d1117-380c.svg)
+![scikit-learn](.github/readme/insignias/scikit-learn-random-forest-0d1117-e553.svg)
+![DAM](.github/readme/insignias/proyecto-final-dam-2026-0d1117-e21b.svg)
 
 </div>
 
